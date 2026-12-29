@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="it" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0b0c0e">
+  <meta name="description" content="Bet Capital: gestione matematica del bankroll per scommesse sportive.">
+  <title>Bet Capital</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;750;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="logo">BC</div>
+        <div>
+          <strong>Bet Capital</strong>
+          <small>Bankroll manager</small>
+        </div>
+      </div>
+      <nav class="side-nav" aria-label="Navigazione principale">
+        <button type="button" data-nav="dashboard"><span data-icon="dashboard"></span><span>Dashboard</span></button>
+        <button type="button" data-nav="schedine"><span data-icon="bets"></span><span>Schedine</span></button>
+        <button type="button" data-nav="storico"><span data-icon="history"></span><span>Storico</span></button>
+        <button type="button" data-nav="impostazioni"><span data-icon="settings"></span><span>Impostazioni</span></button>
+      </nav>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <div>
+          <h1 id="view-title">Dashboard</h1>
+          <p id="view-subtitle"></p>
+        </div>
+        <button type="button" class="btn primary" id="new-bet-btn">
+          <span data-icon="plus"></span><span>Nuova schedina</span>
+        </button>
+      </header>
+      <div id="view" class="view"></div>
+    </main>
+
+    <nav class="bottom-nav" aria-label="Navigazione principale">
+      <button type="button" data-nav="dashboard"><span data-icon="dashboard"></span><span>Home</span></button>
+      <button type="button" data-nav="schedine"><span data-icon="bets"></span><span>Schedine</span></button>
+      <button type="button" data-nav="storico"><span data-icon="history"></span><span>Storico</span></button>
+      <button type="button" data-nav="impostazioni"><span data-icon="settings"></span><span>Impostazioni</span></button>
+    </nav>
+  </div>
+
+  <div id="modal-root" class="modal-root" hidden></div>
+  <div id="toast-root" class="toast-root" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
